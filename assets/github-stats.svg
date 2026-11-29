@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Ye Jianqin-xmum&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 59, Total Commits  (last year) : 3634, Total PRs: 106, Total Issues: 91, Contributed to (last year): 6</desc>
+        <title id="titleId">YeJianqin-xmum&#39;s GitHub Stats, Rank: A</title>
+        <desc id="descId">Total Stars Earned: 59, Total Commits  (last year) : 3647, Total PRs: 110, Total Issues: 91, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 61.54662258973235;
+        stroke-dashoffset: 60.76686262260523;
       }
     }
   
@@ -133,7 +133,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Ye Jianqin-xmum&#39;s GitHub Stats</text>
+      >YeJianqin-xmum&#39;s GitHub Stats</text>
     </g>
       </g>
     
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >106</text>
+      >110</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
